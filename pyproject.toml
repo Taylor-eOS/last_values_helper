@@ -1,0 +1,11 @@
+[build-system]
+requires=["setuptools>=61.0"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="last_values_helper"
+version="0.1.0"
+description="Utility for storing and retrieving last used values."
+authors=[{name="author"}]
+requires-python=">=3.8"
+dependencies=[]
